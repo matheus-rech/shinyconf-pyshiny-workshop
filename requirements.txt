@@ -6,6 +6,6 @@ plotnine==0.13.4
 seaborn==0.13.2
 shiny==0.8.1
 shinylive==0.2.4
-streamlit==1.33.0
+streamlit==1.37.0
 ruff==0.3.7
 pydantic==2.7.0
